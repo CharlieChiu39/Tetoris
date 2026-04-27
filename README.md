@@ -43,7 +43,7 @@ The single-file version also includes on-screen control buttons for easier demon
 
 ## Assignment Scoring Coverage
 
-| Score | Requirement | Implementation |
+| Requirement | Score | Implementation |
 |---|---:|---|
 | Visual design | 10% | Colorful tetromino blocks, responsive layout, dark/light theme using CSS variables |
 | Basic controls | 40% | Move, rotate, soft drop, hard drop, hold, DAS/ARR repeat handling |
@@ -70,18 +70,19 @@ The single-file version also includes on-screen control buttons for easier demon
 
 ```text
 Tetoris/
-├── submission.html   Single-file assignment upload version
-├── index.html        Modular development entry
-├── style.css         Modular development styles
-└── js/
-    ├── main.js       Entry point and main loop
-    ├── game.js       State machine, scoring, level, piece flow
-    ├── board.js      Board matrix, collision, locking, line clear
-    ├── piece.js      Tetromino definitions, 7-bag, rotation data
-    ├── render.js     Canvas rendering for board, ghost, next, hold
-    ├── input.js      Keyboard input and repeat handling
-    ├── effects.js    Line clear flash and particles
-    └── audio.js      Web Audio sound effects
+|-- submission.html   Single-file assignment upload version
+|-- index.html        Modular development entry
+|-- style.css         Modular development styles
+|-- js/
+|   |-- main.js       Entry point and main loop
+|   |-- game.js       State machine, scoring, level, piece flow
+|   |-- board.js      Board matrix, collision, locking, line clear
+|   |-- piece.js      Tetromino definitions, 7-bag, rotation data
+|   |-- render.js     Canvas rendering for board, ghost, next, hold
+|   |-- input.js      Keyboard input and repeat handling
+|   |-- effects.js    Line clear flash and particles
+|   `-- audio.js      Web Audio sound effects
+`-- README.md
 ```
 
 ## Manual Test Checklist

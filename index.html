@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="zh-Hant" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Tetoris - Tetris Canvas Game</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="app">
+    <header class="topbar">
+      <h1 class="title">TETORIS</h1>
+      <div class="btns">
+        <button id="muteBtn" class="icon-btn" title="Mute (M)" aria-label="Mute">SFX</button>
+        <button id="themeToggle" class="icon-btn" title="Theme (T)" aria-label="Theme">THEME</button>
+      </div>
+    </header>
+
+    <main class="game">
+      <aside class="side left">
+        <div class="panel">
+          <div class="panel-label">HOLD</div>
+          <canvas id="holdCanvas" width="120" height="120"></canvas>
+        </div>
+        <div class="panel stats">
+          <div class="stat">
+            <div class="stat-label">SCORE</div>
+            <div id="score" class="stat-value">0</div>
+          </div>
+          <div class="stat">
+            <div class="stat-label">LEVEL</div>
+            <div id="level" class="stat-value">1</div>
+          </div>
+          <div class="stat">
+            <div class="stat-label">LINES</div>
+            <div id="lines" class="stat-value">0</div>
+          </div>
+        </div>
+      </aside>
+
+      <section class="board-wrap">
+        <canvas id="boardCanvas" width="300" height="600"></canvas>
+        <canvas id="fxCanvas" width="300" height="600" class="fx"></canvas>
+        <div id="overlay" class="overlay">
+          <div class="overlay-card">
+            <h2 id="overlayTitle">TETORIS</h2>
+            <p id="overlaySubtitle">Press start to play</p>
+            <button id="startBtn" class="btn primary">START</button>
+            <div class="hint">
+              <div>Left/Right or A/D: move | Up/W: rotate</div>
+              <div>Down/S: soft drop | Space: hard drop</div>
+              <div>C: hold | P: pause | R: restart | T: theme</div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <aside class="side right">
+        <div class="panel">
+          <div class="panel-label">NEXT</div>
+          <canvas id="nextCanvas" width="120" height="320"></canvas>
+        </div>
+      </aside>
+    </main>
+
+    <footer class="footer">
+      <span>HTML Canvas - zero dependencies</span>
+    </footer>
+  </div>
+
+  <script type="module" src="js/main.js"></script>
+</body>
+</html>

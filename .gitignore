@@ -1,0 +1,5 @@
+.claude/
+.edge-profile/
+*.log
+*.tmp
+*.png
